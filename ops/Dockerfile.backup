@@ -1,4 +1,4 @@
-FROM postgres:17-alpine
+FROM postgres:19-alpine
 RUN apk add --no-cache nodejs
 WORKDIR /app
 COPY scripts/backup.mjs scripts/backup-crypto.mjs scripts/backup-schedule.mjs ./scripts/
